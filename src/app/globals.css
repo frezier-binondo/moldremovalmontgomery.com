@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-source-serif), ui-serif, Georgia, serif;
+
+  --color-forest-950: #071917;
+  --color-forest-900: #0d2825;
+  --color-forest-800: #133935;
+  --color-emerald-700: #0d6e56;
+  --color-emerald-600: #0f8567;
+  --color-emerald-50: #effaf6;
+  --color-alabaster: #f7f9f8;
+  --color-popup: #d94e1f;
+  --color-popup-dark: #b63b12;
+  --color-popup-light: #ff9a62;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #f7f9f8;
+    color: #162624;
+    font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+    padding-bottom: 4.5rem;
+  }
+
+  @media (min-width: 768px) {
+    body {
+      padding-bottom: 0;
+    }
+  }
+}
+
+/* Active in-body internal & external links: underlined + vibrant popup color */
+.body-link {
+  color: #d94e1f;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #d94e1f;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  border-radius: 4px;
+  padding: 0 2px;
+  transition: color 180ms ease, background-color 180ms ease, text-decoration-color 180ms ease, transform 180ms ease;
+}
+
+.body-link:hover,
+.body-link:focus-visible,
+.body-link:active {
+  color: #9e2d08;
+  background-color: rgba(217, 78, 31, 0.14);
+  text-decoration-color: #0d6e56;
+  outline: none;
+}
+
+.body-link-on-dark {
+  color: #ff9a62;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #ff9a62;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  border-radius: 4px;
+  padding: 0 2px;
+  transition: color 180ms ease, background-color 180ms ease;
+}
+
+.body-link-on-dark:hover,
+.body-link-on-dark:focus-visible,
+.body-link-on-dark:active {
+  color: #ffffff;
+  background-color: rgba(255, 154, 98, 0.24);
+  text-decoration-color: #ffffff;
+}
+
+/* Subtle pulsing ring for phone-first conversion button */
+@keyframes pulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(217, 78, 31, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(217, 78, 31, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(217, 78, 31, 0);
+  }
+}
+
+.cta-pulse {
+  animation: pulseRing 2.6s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-pulse {
+    animation: none;
+  }
+}
