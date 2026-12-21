@@ -89,40 +89,36 @@ export default function HomePage() {
           className="object-cover object-center opacity-60"
         />
         <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0b192c]/88 via-[#0b192c]/60 to-[#0b192c]/35"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0b192c]/70 via-[#0b192c]/55 to-[#0b192c]/85"
           aria-hidden="true"
         />
-        <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b192c]/80 via-transparent to-[#0b192c]/35"
-          aria-hidden="true"
-        />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:py-24 lg:px-8">
-          <div className="space-y-6 lg:col-span-7">
+        <div className="relative mx-auto max-w-5xl px-4 py-20 text-center sm:px-6 lg:py-28 lg:px-8">
+          <div className="flex flex-col items-center space-y-6">
             <Reveal>
-              <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-sky-200">
+              <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/35 bg-[#0b192c]/60 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-sky-200 backdrop-blur-sm">
                 <MapPin className="h-3.5 w-3.5 text-[#f59e0b]" />
                 {HOME_CONTENT.hero.badge}
               </span>
             </Reveal>
 
             <Reveal delay={0.08}>
-              <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl lg:leading-[1.08]">
+              <h1 className="text-4xl font-extrabold tracking-tight text-white drop-shadow-sm sm:text-5xl lg:text-6xl lg:leading-[1.08]">
                 {HOME_CONTENT.hero.h1}
               </h1>
             </Reveal>
 
             <Reveal delay={0.14}>
-              <p className="max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
+              <p className="mx-auto max-w-3xl text-base leading-relaxed text-slate-100 sm:text-lg lg:text-xl">
                 {HOME_CONTENT.hero.subtitle}
               </p>
             </Reveal>
 
             <Reveal delay={0.2}>
-              <div className="flex flex-wrap items-center gap-4 pt-2">
+              <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
                 <CallNowButton variant="primary" pulse />
                 <Link
                   href="/services"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-6 py-4 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-white/20"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-[#0b192c]/55 px-6 py-4 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-white/20"
                 >
                   <span>Explore 9 Core Services</span>
                   <ArrowRight className="h-4 w-4" />
@@ -130,47 +126,20 @@ export default function HomePage() {
               </div>
             </Reveal>
 
-            <Reveal delay={0.26}>
-              <ul className="grid gap-2.5 pt-4 text-sm text-slate-100/95 sm:grid-cols-3">
+            <Reveal delay={0.26} className="w-full pt-4">
+              <ul className="mx-auto grid max-w-4xl gap-3 text-sm text-slate-100 sm:grid-cols-3">
                 {HOME_CONTENT.hero.highlights.map((item) => (
-                  <li key={item} className="flex items-start gap-2">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#f59e0b]" />
+                  <li
+                    key={item}
+                    className="flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-[#0b192c]/50 px-4 py-2.5 backdrop-blur-sm"
+                  >
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-[#f59e0b]" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
             </Reveal>
           </div>
-
-          <Reveal delay={0.16} className="lg:col-span-5">
-            <div className="relative overflow-hidden rounded-3xl border border-sky-200/20 bg-[#10243e] shadow-2xl ring-1 ring-white/10">
-              <div className="relative aspect-[4/3] w-full">
-                <Image
-                  src={HOME_CONTENT.hero.image}
-                  alt={HOME_CONTENT.hero.imageAlt}
-                  fill
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 45vw"
-                  className="object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0b192c]/80 via-transparent to-transparent" />
-              </div>
-              <div className="grid grid-cols-3 divide-x divide-white/10 border-t border-sky-300/15 bg-[#0b192c]/95 px-4 py-4 text-center">
-                <div>
-                  <p className="text-lg font-extrabold text-[#f59e0b]">24–48h</p>
-                  <p className="text-[11px] font-medium text-slate-300">Growth Window</p>
-                </div>
-                <div>
-                  <p className="text-lg font-extrabold text-sky-300">9 Core</p>
-                  <p className="text-[11px] font-medium text-slate-300">Mold Services</p>
-                </div>
-                <div>
-                  <p className="text-lg font-extrabold text-white">6 Cities</p>
-                  <p className="text-[11px] font-medium text-slate-300">River Region</p>
-                </div>
-              </div>
-            </div>
-          </Reveal>
         </div>
       </section>
 
