@@ -91,9 +91,9 @@ export default async function ServiceDetailPage({
       <JsonLd data={schema} />
 
       {/* HERO */}
-      <section className="bg-[#0b192c] text-white">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
-          <div className="space-y-5 lg:col-span-7">
+      <section className="bg-arch-grid bg-[#0b192c] text-white">
+        <div className="mx-auto max-w-5xl px-4 py-16 text-center sm:px-6 lg:py-22 lg:px-8">
+          <div className="flex flex-col items-center space-y-5">
             <Breadcrumbs
               items={[
                 { label: "Home", href: "/" },
@@ -101,13 +101,16 @@ export default async function ServiceDetailPage({
                 { label: service.shortName },
               ]}
               onDark
+              centered
             />
             <span className="inline-block rounded-full border border-sky-400/30 bg-sky-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-200">
               {service.category} • Montgomery, AL
             </span>
             <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">{service.h1}</h1>
-            <p className="text-base leading-relaxed text-slate-200 sm:text-lg">{service.tagline}</p>
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            <p className="mx-auto max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
+              {service.tagline}
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
               <CallNowButton variant="primary" pulse />
               <Link
                 href="/services"
@@ -117,19 +120,6 @@ export default async function ServiceDetailPage({
               </Link>
             </div>
           </div>
-
-          <div className="lg:col-span-5">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl border border-white/15 shadow-2xl">
-              <Image
-                src={service.heroImage}
-                alt={service.heroImageAlt}
-                fill
-                priority
-                sizes="(max-width: 1024px) 100vw, 42vw"
-                className="object-cover"
-              />
-            </div>
-          </div>
         </div>
       </section>
 
@@ -137,6 +127,19 @@ export default async function ServiceDetailPage({
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="space-y-10 lg:col-span-8">
+            <Reveal>
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-slate-200 shadow-lg">
+                <Image
+                  src={service.heroImage}
+                  alt={service.heroImageAlt}
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 66vw"
+                  className="object-cover"
+                />
+              </div>
+            </Reveal>
+
             <Reveal className="space-y-4">
               <h2 className="text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
                 Understanding {service.shortName} in Montgomery

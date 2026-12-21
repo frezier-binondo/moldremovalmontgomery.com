@@ -61,9 +61,13 @@ export default function LocationsHubPage() {
 
       {/* HERO */}
       <section className="bg-arch-grid bg-[#0b192c] text-white">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
-          <div className="space-y-5 lg:col-span-7">
-            <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Locations" }]} onDark />
+        <div className="mx-auto max-w-5xl px-4 py-16 text-center sm:px-6 lg:py-22 lg:px-8">
+          <div className="flex flex-col items-center space-y-5">
+            <Breadcrumbs
+              items={[{ label: "Home", href: "/" }, { label: "Locations" }]}
+              onDark
+              centered
+            />
             <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-400/30 bg-sky-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-200">
               <Compass className="h-3.5 w-3.5 text-[#f59e0b]" />
               Montgomery + 5 Nearby River Region Markets
@@ -71,24 +75,11 @@ export default function LocationsHubPage() {
             <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">
               {LOCATIONS_HUB_CONTENT.h1}
             </h1>
-            <p className="text-base leading-relaxed text-slate-200 sm:text-lg">
+            <p className="mx-auto max-w-3xl text-base leading-relaxed text-slate-200 sm:text-lg">
               {LOCATIONS_HUB_CONTENT.heroSubtitle}
             </p>
             <div className="pt-2">
               <CallNowButton variant="primary" pulse />
-            </div>
-          </div>
-
-          <div className="lg:col-span-5">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl border border-white/15 shadow-2xl">
-              <Image
-                src={LOCATIONS_HUB_CONTENT.heroImage}
-                alt={LOCATIONS_HUB_CONTENT.heroImageAlt}
-                fill
-                priority
-                sizes="(max-width: 1024px) 100vw, 42vw"
-                className="object-cover"
-              />
             </div>
           </div>
         </div>
@@ -250,18 +241,33 @@ export default function LocationsHubPage() {
           ))}
         </div>
 
-        {/* LOCAL BUILDING SCENARIOS */}
+        {/* LOCAL BUILDING SCENARIOS WITH FEATURED BODY IMAGE */}
         <Reveal className="mt-14 rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
-          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
-            Neighborhood-Level Building Science
-          </span>
-          <h2 className="mt-2 text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
-            {LOCATIONS_HUB_CONTENT.localScenariosHeading}
-          </h2>
-          <div className="mt-4 space-y-4 text-base leading-relaxed text-slate-700">
-            {LOCATIONS_HUB_CONTENT.localScenariosParagraphs.map((p, idx) => (
-              <p key={idx}>{p}</p>
-            ))}
+          <div className="grid items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
+                Neighborhood-Level Building Science
+              </span>
+              <h2 className="mt-2 text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
+                {LOCATIONS_HUB_CONTENT.localScenariosHeading}
+              </h2>
+              <div className="mt-4 space-y-4 text-base leading-relaxed text-slate-700">
+                {LOCATIONS_HUB_CONTENT.localScenariosParagraphs.map((p, idx) => (
+                  <p key={idx}>{p}</p>
+                ))}
+              </div>
+            </div>
+            <div className="lg:col-span-5">
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-slate-200 shadow-lg">
+                <Image
+                  src={LOCATIONS_HUB_CONTENT.heroImage}
+                  alt={LOCATIONS_HUB_CONTENT.heroImageAlt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  className="object-cover"
+                />
+              </div>
+            </div>
           </div>
         </Reveal>
 

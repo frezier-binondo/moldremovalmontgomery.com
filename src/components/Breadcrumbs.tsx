@@ -9,13 +9,19 @@ export interface BreadcrumbItem {
 export function Breadcrumbs({
   items,
   onDark = false,
+  centered = false,
 }: {
   items: BreadcrumbItem[];
   onDark?: boolean;
+  centered?: boolean;
 }) {
   return (
     <nav aria-label="Breadcrumb" className="mb-4">
-      <ol className="flex flex-wrap items-center gap-1.5 text-xs font-medium sm:text-sm">
+      <ol
+        className={`flex flex-wrap items-center gap-1.5 text-xs font-medium sm:text-sm ${
+          centered ? "justify-center" : ""
+        }`}
+      >
         {items.map((item, index) => {
           const isLast = index === items.length - 1;
           return (
