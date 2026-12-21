@@ -22,12 +22,12 @@ export function Breadcrumbs({
             <li key={item.label} className="inline-flex items-center gap-1.5">
               {index > 0 && (
                 <ChevronRight
-                  className={`h-3.5 w-3.5 ${onDark ? "text-emerald-300/60" : "text-slate-400"}`}
+                  className={`h-3.5 w-3.5 ${onDark ? "text-sky-300/60" : "text-slate-400"}`}
                   aria-hidden="true"
                 />
               )}
               {isLast || !item.href ? (
-                <span className={onDark ? "text-emerald-200 font-semibold" : "text-slate-900 font-semibold"}>
+                <span className={onDark ? "font-semibold text-sky-200" : "font-semibold text-[#0b192c]"}>
                   {item.label}
                 </span>
               ) : (

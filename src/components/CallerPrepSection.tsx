@@ -15,11 +15,11 @@ export function CallerPrepSection({
   return (
     <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
       <Reveal>
-        <div className="overflow-hidden rounded-3xl bg-[#0d2825] text-white shadow-2xl shadow-emerald-950/20">
+        <div className="bg-arch-grid overflow-hidden rounded-3xl border border-slate-800 bg-[#0b192c] text-white shadow-2xl shadow-slate-900/20">
           <div className="grid gap-10 p-8 sm:p-10 lg:grid-cols-12 lg:p-12">
             <div className="space-y-5 lg:col-span-5">
-              <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-200">
-                <PhoneCall className="h-3.5 w-3.5" />
+              <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-200">
+                <PhoneCall className="h-3.5 w-3.5 text-[#f59e0b]" />
                 Phone-Only Fast Dispatch • Zero Forms
               </span>
               <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
@@ -53,12 +53,12 @@ export function CallerPrepSection({
                 {CALLER_CHECKLIST.map((item, idx) => (
                   <div
                     key={item.title}
-                    className={`rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm ${
+                    className={`rounded-2xl border border-white/10 bg-[#10243e]/80 p-4 backdrop-blur-sm ${
                       idx === CALLER_CHECKLIST.length - 1 && !compact ? "sm:col-span-2" : ""
                     }`}
                   >
                     <div className="flex items-start gap-3">
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#ff9a62]" />
+                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#f59e0b]" />
                       <div>
                         <h3 className="text-sm font-bold text-white">{item.title}</h3>
                         <p className="mt-1 text-xs leading-relaxed text-slate-300">{item.detail}</p>

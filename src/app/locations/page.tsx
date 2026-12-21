@@ -60,12 +60,12 @@ export default function LocationsHubPage() {
       <JsonLd data={schema} />
 
       {/* HERO */}
-      <section className="bg-[#071917] text-white">
+      <section className="bg-arch-grid bg-[#0b192c] text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
           <div className="space-y-5 lg:col-span-7">
             <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Locations" }]} onDark />
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-200">
-              <Compass className="h-3.5 w-3.5 text-[#ff9a62]" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-400/30 bg-sky-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-200">
+              <Compass className="h-3.5 w-3.5 text-[#f59e0b]" />
               Montgomery + 5 Nearby River Region Markets
             </span>
             <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">
@@ -97,10 +97,10 @@ export default function LocationsHubPage() {
       {/* 5 NEARBY MARKET CARDS */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <Reveal className="mb-10 max-w-2xl space-y-2">
-          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
             5 Nearby Markets Served Daily
           </span>
-          <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+          <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
             Explore Our Dedicated City Guides Around Montgomery
           </h2>
         </Reveal>
@@ -119,16 +119,16 @@ export default function LocationsHubPage() {
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <span className="absolute left-3.5 top-3.5 rounded-full bg-[#071917]/85 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-emerald-200">
+                <span className="absolute left-3.5 top-3.5 rounded-full bg-[#0b192c]/85 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-sky-200">
                   {loc.county}
                 </span>
               </div>
               <div className="flex flex-1 flex-col p-6">
-                <div className="flex items-center gap-1.5 text-xs font-semibold text-[#0d6e56]">
+                <div className="flex items-center gap-1.5 text-xs font-semibold text-[#0e7490]">
                   <MapPin className="h-3.5 w-3.5" />
                   <span>{loc.distanceFromMontgomery}</span>
                 </div>
-                <h3 className="mt-2 text-2xl font-extrabold text-[#0d2825]">{loc.cityState}</h3>
+                <h3 className="mt-2 text-2xl font-extrabold text-[#0b192c]">{loc.cityState}</h3>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{loc.tagline}</p>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   {loc.neighborhoods.slice(0, 3).map((nb) => (
@@ -144,7 +144,7 @@ export default function LocationsHubPage() {
                   <Link href={`/locations/${loc.slug}`} className="body-link text-sm">
                     Mold Removal in {loc.cityState}
                   </Link>
-                  <ArrowRight className="h-4 w-4 text-[#d94e1f] transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="h-4 w-4 text-[#1d4ed8] transition-transform group-hover:translate-x-1" />
                 </div>
               </div>
             </StaggerCard>
@@ -157,10 +157,10 @@ export default function LocationsHubPage() {
         <div className="mx-auto max-w-7xl space-y-16 px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <Reveal className="space-y-4 lg:col-span-7">
-              <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+              <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
                 River Region Hydrology &amp; Climate
               </span>
-              <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+              <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
                 {LOCATIONS_HUB_CONTENT.regionalOverviewHeading}
               </h2>
               <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -189,7 +189,7 @@ export default function LocationsHubPage() {
 
           <div className="grid items-start gap-12 lg:grid-cols-12">
             <Reveal className="space-y-4 lg:col-span-6">
-              <h2 className="text-2xl font-extrabold text-[#0d2825] sm:text-3xl">
+              <h2 className="text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
                 {LOCATIONS_HUB_CONTENT.montgomeryNeighborhoodsHeading}
               </h2>
               <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -204,7 +204,7 @@ export default function LocationsHubPage() {
             </Reveal>
 
             <Reveal delay={0.1} className="space-y-4 lg:col-span-6">
-              <h2 className="text-2xl font-extrabold text-[#0d2825] sm:text-3xl">
+              <h2 className="text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
                 {LOCATIONS_HUB_CONTENT.triCountyBreakdownHeading}
               </h2>
               <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -224,10 +224,10 @@ export default function LocationsHubPage() {
       {/* COUNTY WATCHLIST */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <Reveal className="mb-8 max-w-3xl space-y-2">
-          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
             Tri-County Prevention Matrix
           </span>
-          <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+          <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
             {LOCATIONS_HUB_CONTENT.regionalChecklistHeading}
           </h2>
         </Reveal>
@@ -238,11 +238,11 @@ export default function LocationsHubPage() {
               key={row.county}
               className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
             >
-              <div className="flex items-center gap-2 text-[#0d6e56]">
+              <div className="flex items-center gap-2 text-[#0e7490]">
                 <ShieldCheck className="h-5 w-5 shrink-0" />
-                <h3 className="text-lg font-extrabold text-[#0d2825]">{row.county}</h3>
+                <h3 className="text-lg font-extrabold text-[#0b192c]">{row.county}</h3>
               </div>
-              <p className="mt-2 text-xs font-bold uppercase tracking-wider text-[#d94e1f]">
+              <p className="mt-2 text-xs font-bold uppercase tracking-wider text-[#1d4ed8]">
                 Primary Focus: {row.focus}
               </p>
               <p className="mt-3 text-sm leading-relaxed text-slate-700">{row.guidance}</p>
@@ -252,10 +252,10 @@ export default function LocationsHubPage() {
 
         {/* LOCAL BUILDING SCENARIOS */}
         <Reveal className="mt-14 rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
-          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
             Neighborhood-Level Building Science
           </span>
-          <h2 className="mt-2 text-2xl font-extrabold text-[#0d2825] sm:text-3xl">
+          <h2 className="mt-2 text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
             {LOCATIONS_HUB_CONTENT.localScenariosHeading}
           </h2>
           <div className="mt-4 space-y-4 text-base leading-relaxed text-slate-700">
@@ -268,7 +268,7 @@ export default function LocationsHubPage() {
         {/* DISPATCH & SERVICE LINKS */}
         <div className="mt-14 grid gap-10 rounded-3xl border border-slate-200 bg-white p-8 lg:grid-cols-12">
           <div className="space-y-4 lg:col-span-7">
-            <h2 className="text-2xl font-extrabold text-[#0d2825] sm:text-3xl">
+            <h2 className="text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
               {LOCATIONS_HUB_CONTENT.countyDispatchHeading}
             </h2>
             <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -282,8 +282,8 @@ export default function LocationsHubPage() {
             </div>
           </div>
 
-          <div className="rounded-2xl bg-[#effaf6] p-6 lg:col-span-5">
-            <h3 className="text-lg font-extrabold text-[#0d2825]">
+          <div className="rounded-2xl bg-[#eef6fb] p-6 lg:col-span-5">
+            <h3 className="text-lg font-extrabold text-[#0b192c]">
               All 9 Mold Services Available Across Every City
             </h3>
             <ul className="mt-4 grid gap-2 text-sm">

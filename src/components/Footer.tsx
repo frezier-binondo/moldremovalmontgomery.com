@@ -8,7 +8,7 @@ import { CallNowButton } from "./CallNowButton";
 
 export function Footer() {
   return (
-    <footer className="border-t border-emerald-950/40 bg-[#071917] text-slate-200">
+    <footer className="border-t border-slate-800 bg-[#0b192c] text-slate-200">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Column 1: Brand + Phone-Only CTA */}
@@ -22,15 +22,15 @@ export function Footer() {
 
             <div className="space-y-2.5 text-sm text-slate-300">
               <div className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#ff9a62]" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#f59e0b]" />
                 <span>Serving Montgomery, Prattville, Millbrook, Wetumpka, Pike Road &amp; Deatsville, AL</span>
               </div>
               <div className="flex items-start gap-2.5">
-                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" />
                 <span>{SITE_CONFIG.serviceHours}</span>
               </div>
               <div className="flex items-start gap-2.5">
-                <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+                <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" />
                 <span>Source-first containment &amp; moisture verification</span>
               </div>
             </div>
@@ -42,7 +42,7 @@ export function Footer() {
 
           {/* Column 2: Services Silo */}
           <div className="lg:col-span-3">
-            <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-300">
+            <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-sky-300">
               Mold Services Silo
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -55,7 +55,7 @@ export function Footer() {
                 <li key={service.slug}>
                   <Link
                     href={`/services/${service.slug}`}
-                    className="text-slate-300 hover:text-[#ff9a62] hover:underline underline-offset-4 transition-colors"
+                    className="text-slate-300 underline-offset-4 transition-colors hover:text-sky-300 hover:underline"
                   >
                     {service.shortName}
                   </Link>
@@ -66,7 +66,7 @@ export function Footer() {
 
           {/* Column 3: Locations & Pages */}
           <div className="lg:col-span-2">
-            <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-300">
+            <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-sky-300">
               Service Areas
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -79,7 +79,7 @@ export function Footer() {
                 <li key={loc.slug}>
                   <Link
                     href={`/locations/${loc.slug}`}
-                    className="text-slate-300 hover:text-[#ff9a62] hover:underline underline-offset-4 transition-colors"
+                    className="text-slate-300 underline-offset-4 transition-colors hover:text-sky-300 hover:underline"
                   >
                     {loc.cityState}
                   </Link>
@@ -87,22 +87,22 @@ export function Footer() {
               ))}
             </ul>
 
-            <h2 className="mt-7 text-xs font-bold uppercase tracking-[0.16em] text-emerald-300">
+            <h2 className="mt-7 text-xs font-bold uppercase tracking-[0.16em] text-sky-300">
               Resources
             </h2>
             <ul className="mt-3 space-y-2.5 text-sm">
               <li>
-                <Link href="/blog" className="text-slate-300 hover:text-[#ff9a62] hover:underline underline-offset-4">
+                <Link href="/blog" className="text-slate-300 underline-offset-4 hover:text-sky-300 hover:underline">
                   Mold &amp; Moisture Blog
                 </Link>
               </li>
               <li>
-                <Link href="/faq" className="text-slate-300 hover:text-[#ff9a62] hover:underline underline-offset-4">
+                <Link href="/faq" className="text-slate-300 underline-offset-4 hover:text-sky-300 hover:underline">
                   10 Key FAQs
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-slate-300 hover:text-[#ff9a62] hover:underline underline-offset-4">
+                <Link href="/contact" className="text-slate-300 underline-offset-4 hover:text-sky-300 hover:underline">
                   Contact Us &amp; Map
                 </Link>
               </li>
@@ -112,7 +112,7 @@ export function Footer() {
           {/* Column 4: Visible Google Map */}
           <div className="lg:col-span-3">
             <div className="flex items-center justify-between gap-2">
-              <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-emerald-300">
+              <h2 className="text-xs font-bold uppercase tracking-[0.16em] text-sky-300">
                 Montgomery, AL Service Map
               </h2>
               <a
@@ -125,7 +125,7 @@ export function Footer() {
                 <ExternalLink className="h-3 w-3" />
               </a>
             </div>
-            <div className="mt-4 overflow-hidden rounded-2xl border border-emerald-500/30 bg-[#0d2825] shadow-xl">
+            <div className="mt-4 overflow-hidden rounded-2xl border border-sky-400/25 bg-[#10243e] shadow-xl">
               <iframe
                 title="Montgomery, AL Mold Removal Service Area Map"
                 src={SITE_CONFIG.mapEmbedUrl}

@@ -22,7 +22,13 @@ export function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
+      <header className="sticky top-0 z-50 border-b border-slate-200/90 bg-white/95 shadow-sm shadow-slate-900/[0.03] backdrop-blur-md">
+        {/* Crisp top brand accent hairline */}
+        <div
+          className="h-1 w-full bg-gradient-to-r from-[#0b192c] via-[#0e7490] to-[#f59e0b]"
+          aria-hidden="true"
+        />
+
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
           <BrandLogo />
 
@@ -40,8 +46,8 @@ export function Header() {
                       href={item.href}
                       className={`inline-flex items-center gap-1 rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors ${
                         active
-                          ? "text-[#d94e1f] underline decoration-2 underline-offset-4 bg-[#d94e1f]/10"
-                          : "text-slate-700 hover:bg-emerald-50 hover:text-[#0d6e56]"
+                          ? "bg-[#1d4ed8]/10 text-[#1d4ed8] underline decoration-2 underline-offset-4"
+                          : "text-slate-700 hover:bg-[#eef6fb] hover:text-[#0b192c]"
                       }`}
                     >
                       <span>{item.label}</span>
@@ -49,10 +55,10 @@ export function Header() {
                     </Link>
 
                     <div className="pointer-events-none invisible absolute left-0 top-full pt-2 opacity-0 transition-all duration-150 group-hover:pointer-events-auto group-hover:visible group-hover:opacity-100">
-                      <div className="w-72 rounded-2xl border border-slate-200 bg-white p-3 shadow-2xl shadow-slate-900/10">
+                      <div className="w-72 rounded-2xl border border-slate-200 bg-white p-3 shadow-2xl shadow-slate-900/12">
                         <Link
                           href={item.href}
-                          className="mb-1.5 block rounded-xl bg-[#effaf6] px-3 py-2 text-xs font-bold uppercase tracking-wider text-[#0d6e56] hover:bg-[#0d6e56] hover:text-white transition-colors"
+                          className="mb-1.5 block rounded-xl bg-[#eef6fb] px-3 py-2 text-xs font-bold uppercase tracking-wider text-[#0e7490] transition-colors hover:bg-[#0b192c] hover:text-white"
                         >
                           {isServices ? "All 9 Montgomery Services →" : "All Montgomery & Nearby Cities →"}
                         </Link>
@@ -64,8 +70,8 @@ export function Header() {
                                   href={`/services/${svc.slug}`}
                                   className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                                     pathname === `/services/${svc.slug}`
-                                      ? "bg-[#d94e1f]/12 text-[#d94e1f] underline underline-offset-4"
-                                      : "text-slate-700 hover:bg-slate-50 hover:text-[#d94e1f]"
+                                      ? "bg-[#1d4ed8]/10 text-[#1d4ed8] underline underline-offset-4"
+                                      : "text-slate-700 hover:bg-slate-50 hover:text-[#1d4ed8]"
                                   }`}
                                 >
                                   {svc.shortName}
@@ -77,8 +83,8 @@ export function Header() {
                                   href={`/locations/${loc.slug}`}
                                   className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                                     pathname === `/locations/${loc.slug}`
-                                      ? "bg-[#d94e1f]/12 text-[#d94e1f] underline underline-offset-4"
-                                      : "text-slate-700 hover:bg-slate-50 hover:text-[#d94e1f]"
+                                      ? "bg-[#1d4ed8]/10 text-[#1d4ed8] underline underline-offset-4"
+                                      : "text-slate-700 hover:bg-slate-50 hover:text-[#1d4ed8]"
                                   }`}
                                 >
                                   {loc.cityState} ({loc.county})
@@ -97,8 +103,8 @@ export function Header() {
                   href={item.href}
                   className={`rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors ${
                     active
-                      ? "text-[#d94e1f] underline decoration-2 underline-offset-4 bg-[#d94e1f]/10"
-                      : "text-slate-700 hover:bg-emerald-50 hover:text-[#0d6e56]"
+                      ? "bg-[#1d4ed8]/10 text-[#1d4ed8] underline decoration-2 underline-offset-4"
+                      : "text-slate-700 hover:bg-[#eef6fb] hover:text-[#0b192c]"
                   }`}
                 >
                   {item.label}
@@ -145,7 +151,7 @@ export function Header() {
                       onClick={() => setMobileOpen(false)}
                       className={`block rounded-xl px-4 py-3 text-base font-semibold ${
                         active
-                          ? "bg-[#d94e1f]/12 text-[#d94e1f] underline decoration-2 underline-offset-4"
+                          ? "bg-[#1d4ed8]/10 text-[#1d4ed8] underline decoration-2 underline-offset-4"
                           : "text-slate-800 hover:bg-slate-50"
                       }`}
                     >
@@ -154,8 +160,8 @@ export function Header() {
                   );
                 })}
 
-                <div className="pt-3 border-t border-slate-100">
-                  <p className="px-4 pb-2 text-xs font-bold uppercase tracking-wider text-[#0d6e56]">
+                <div className="border-t border-slate-100 pt-3">
+                  <p className="px-4 pb-2 text-xs font-bold uppercase tracking-wider text-[#0e7490]">
                     Core Services
                   </p>
                   <div className="grid grid-cols-1 gap-1 sm:grid-cols-2">
@@ -164,7 +170,7 @@ export function Header() {
                         key={svc.slug}
                         href={`/services/${svc.slug}`}
                         onClick={() => setMobileOpen(false)}
-                        className="rounded-lg px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-[#d94e1f]"
+                        className="rounded-lg px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-[#1d4ed8]"
                       >
                         {svc.shortName}
                       </Link>
@@ -172,8 +178,8 @@ export function Header() {
                   </div>
                 </div>
 
-                <div className="pt-3 border-t border-slate-100">
-                  <p className="px-4 pb-2 text-xs font-bold uppercase tracking-wider text-[#0d6e56]">
+                <div className="border-t border-slate-100 pt-3">
+                  <p className="px-4 pb-2 text-xs font-bold uppercase tracking-wider text-[#0e7490]">
                     Nearby Markets
                   </p>
                   <div className="grid grid-cols-2 gap-1">
@@ -182,7 +188,7 @@ export function Header() {
                         key={loc.slug}
                         href={`/locations/${loc.slug}`}
                         onClick={() => setMobileOpen(false)}
-                        className="rounded-lg px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-[#d94e1f]"
+                        className="rounded-lg px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-[#1d4ed8]"
                       >
                         {loc.cityState}
                       </Link>

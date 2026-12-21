@@ -62,12 +62,12 @@ export default function FaqPage() {
       <JsonLd data={schema} />
 
       {/* HERO */}
-      <section className="bg-[#071917] text-white">
+      <section className="bg-arch-grid bg-[#0b192c] text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
           <div className="space-y-5 lg:col-span-7">
             <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "FAQ" }]} onDark />
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-200">
-              <HelpCircle className="h-3.5 w-3.5 text-[#ff9a62]" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-400/30 bg-sky-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-200">
+              <HelpCircle className="h-3.5 w-3.5 text-[#f59e0b]" />
               10 Essential Questions &amp; Straight Answers
             </span>
             <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">
@@ -114,8 +114,8 @@ export default function FaqPage() {
         </Reveal>
 
         {/* RELATED SILO LINKS + EXTERNAL AUTHORITY */}
-        <Reveal className="mt-12 rounded-3xl border border-emerald-900/15 bg-[#effaf6] p-7">
-          <h2 className="text-xl font-extrabold text-[#0d2825]">
+        <Reveal className="mt-12 rounded-3xl border border-sky-900/15 bg-[#eef6fb] p-7">
+          <h2 className="text-xl font-extrabold text-[#0b192c]">
             Explore Detailed Service &amp; Location Guides
           </h2>
           <p className="mt-2 text-sm text-slate-700">
@@ -124,14 +124,14 @@ export default function FaqPage() {
           <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
             {relatedLinks.map((link) => (
               <li key={link.href} className="flex items-center gap-2 text-sm">
-                <ArrowRight className="h-3.5 w-3.5 shrink-0 text-[#d94e1f]" />
+                <ArrowRight className="h-3.5 w-3.5 shrink-0 text-[#1d4ed8]" />
                 <Link href={link.href} className="body-link">
                   {link.anchor}
                 </Link>
               </li>
             ))}
           </ul>
-          <p className="mt-6 border-t border-emerald-900/15 pt-4 text-sm text-slate-700">
+          <p className="mt-6 border-t border-sky-900/15 pt-4 text-sm text-slate-700">
             For additional health and respiratory guidance regarding indoor dampness, visit{" "}
             <a
               href={EXTERNAL_AUTHORITIES.cdcMold.url}

@@ -53,7 +53,7 @@ export default function ServicesHubPage() {
       <JsonLd data={schema} />
 
       {/* HERO */}
-      <section className="bg-[#071917] text-white">
+      <section className="bg-arch-grid bg-[#0b192c] text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
           <div className="space-y-5 lg:col-span-7">
             <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Services" }]} onDark />
@@ -86,10 +86,10 @@ export default function ServicesHubPage() {
       {/* INTRO EDITORIAL SILO */}
       <section className="mx-auto max-w-5xl px-4 py-16 sm:px-6 lg:px-8">
         <Reveal className="space-y-5">
-          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
             Montgomery Service Pillar
           </span>
-          <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+          <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
             {SERVICES_HUB_CONTENT.introHeading}
           </h2>
           <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -104,10 +104,10 @@ export default function ServicesHubPage() {
       <section className="border-y border-slate-200/80 bg-white py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal className="mb-10 max-w-2xl space-y-2">
-            <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+            <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
               9 Dedicated Sub-Pages
             </span>
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+            <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
               Select the Exact Mold Service You Need
             </h2>
           </Reveal>
@@ -116,7 +116,7 @@ export default function ServicesHubPage() {
             {ALL_SERVICES.map((service, index) => (
               <StaggerCard
                 key={service.slug}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-[#f7f9f8] shadow-sm transition-shadow hover:shadow-xl"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-[#f5f7fa] shadow-sm transition-shadow hover:shadow-xl"
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden">
                   <Image
@@ -126,19 +126,19 @@ export default function ServicesHubPage() {
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <span className="absolute left-3.5 top-3.5 rounded-full bg-[#071917]/85 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-emerald-200">
+                  <span className="absolute left-3.5 top-3.5 rounded-full bg-[#0b192c]/85 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-sky-200">
                     0{index + 1} • {service.category}
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-6">
-                  <h3 className="text-xl font-bold text-[#0d2825]">{service.name}</h3>
+                  <h3 className="text-xl font-bold text-[#0b192c]">{service.name}</h3>
                   <p className="mt-2.5 flex-1 text-sm leading-relaxed text-slate-600">
                     {service.tagline}
                   </p>
                   <ul className="mt-4 space-y-1.5 text-xs text-slate-700">
                     {service.signs.slice(0, 2).map((sign) => (
                       <li key={sign} className="flex items-start gap-2">
-                        <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0d6e56]" />
+                        <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0e7490]" />
                         <span>{sign}</span>
                       </li>
                     ))}
@@ -147,7 +147,7 @@ export default function ServicesHubPage() {
                     <Link href={`/services/${service.slug}`} className="body-link text-sm">
                       View {service.shortName} Guide
                     </Link>
-                    <ArrowRight className="h-4 w-4 text-[#d94e1f] transition-transform group-hover:translate-x-1" />
+                    <ArrowRight className="h-4 w-4 text-[#1d4ed8] transition-transform group-hover:translate-x-1" />
                   </div>
                 </div>
               </StaggerCard>
@@ -160,7 +160,7 @@ export default function ServicesHubPage() {
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <Reveal className="space-y-5 lg:col-span-7">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+            <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
               {SERVICES_HUB_CONTENT.choosingHeading}
             </h2>
             <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -170,7 +170,7 @@ export default function ServicesHubPage() {
             </div>
 
             <div className="pt-4">
-              <h3 className="text-2xl font-extrabold text-[#0d2825]">
+              <h3 className="text-2xl font-extrabold text-[#0b192c]">
                 {SERVICES_HUB_CONTENT.standardsHeading}
               </h3>
               <div className="mt-3 space-y-4 text-base leading-relaxed text-slate-700">
@@ -192,10 +192,10 @@ export default function ServicesHubPage() {
               />
             </div>
 
-            <div className="rounded-2xl border border-emerald-900/15 bg-white p-6 shadow-sm">
-              <div className="flex items-center gap-2 text-[#0d6e56]">
+            <div className="rounded-2xl border border-sky-900/15 bg-white p-6 shadow-sm">
+              <div className="flex items-center gap-2 text-[#0e7490]">
                 <ShieldCheck className="h-5 w-5" />
-                <h3 className="text-lg font-extrabold text-[#0d2825]">
+                <h3 className="text-lg font-extrabold text-[#0b192c]">
                   Services Available Across Nearby Cities
                 </h3>
               </div>

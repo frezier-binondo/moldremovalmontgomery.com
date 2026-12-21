@@ -20,9 +20,9 @@ export function FaqAccordion({ items }: { items: AccordionItem[] }) {
         return (
           <div
             key={item.question}
-            className={`overflow-hidden rounded-2xl border transition-colors ${
+            className={`overflow-hidden rounded-2xl border transition-all ${
               isOpen
-                ? "border-[#0d6e56]/40 bg-white shadow-md shadow-emerald-950/5"
+                ? "border-[#0e7490]/40 bg-white shadow-md shadow-slate-900/5"
                 : "border-slate-200 bg-white hover:border-slate-300"
             }`}
           >
@@ -34,21 +34,22 @@ export function FaqAccordion({ items }: { items: AccordionItem[] }) {
             >
               <div>
                 {item.category && (
-                  <span className="mb-1 inline-block rounded-full bg-[#effaf6] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#0d6e56]">
+                  <span className="mb-1 inline-block rounded-full bg-[#eef6fb] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#0e7490]">
                     {item.category}
                   </span>
                 )}
-                <h3 className="text-base font-bold text-[#0d2825] sm:text-lg">{item.question}</h3>
+                <h3 className="text-base font-bold text-[#0b192c] sm:text-lg">{item.question}</h3>
               </div>
               <motion.span
                 animate={{ rotate: isOpen ? 180 : 0 }}
                 transition={{ duration: 0.22 }}
-                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 text-[#0d6e56]"
+                className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors ${
+                  isOpen ? "bg-[#0b192c] text-[#f59e0b]" : "bg-slate-100 text-[#0e7490]"
+                }`}
               >
                 <ChevronDown className="h-5 w-5" />
               </motion.span>
             </button>
-            {/* Keep answer mounted in DOM for SEO crawlability while smoothly collapsing */}
             <motion.div
               initial={false}
               animate={{

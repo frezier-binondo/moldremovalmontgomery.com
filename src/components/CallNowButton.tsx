@@ -21,13 +21,13 @@ export function CallNowButton({
 }: CallNowButtonProps) {
   const styles: Record<string, string> = {
     primary:
-      "inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#d94e1f] px-7 py-4 text-base font-bold tracking-wide text-white shadow-lg shadow-[#d94e1f]/25 hover:bg-[#b63b12] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d94e1f]",
+      "inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#f59e0b] px-7 py-4 text-base font-extrabold tracking-wide text-[#0b192c] shadow-lg shadow-amber-500/25 hover:bg-[#e08a06] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f59e0b]",
     light:
-      "inline-flex items-center justify-center gap-2.5 rounded-xl bg-white px-7 py-4 text-base font-bold tracking-wide text-[#0d2825] shadow-lg hover:bg-[#effaf6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white",
+      "inline-flex items-center justify-center gap-2.5 rounded-xl bg-white px-7 py-4 text-base font-bold tracking-wide text-[#0b192c] shadow-lg hover:bg-[#eef6fb] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white",
     compact:
-      "inline-flex items-center justify-center gap-2 rounded-lg bg-[#d94e1f] px-4 py-2.5 text-sm font-bold tracking-wide text-white shadow-md shadow-[#d94e1f]/20 hover:bg-[#b63b12]",
+      "inline-flex items-center justify-center gap-2 rounded-lg bg-[#0b192c] px-4 py-2.5 text-sm font-bold tracking-wide text-white shadow-md shadow-slate-900/15 ring-1 ring-amber-400/40 hover:bg-[#19365a]",
     sticky:
-      "flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#d94e1f] px-6 py-3.5 text-base font-bold tracking-wide text-white shadow-xl shadow-[#d94e1f]/35 active:scale-[0.98]",
+      "flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#f59e0b] px-6 py-3.5 text-base font-extrabold tracking-wide text-[#0b192c] shadow-xl shadow-amber-500/35 active:scale-[0.98]",
   };
 
   return (

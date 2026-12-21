@@ -4,16 +4,18 @@
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-source-serif), ui-serif, Georgia, serif;
 
-  --color-forest-950: #071917;
-  --color-forest-900: #0d2825;
-  --color-forest-800: #133935;
-  --color-emerald-700: #0d6e56;
-  --color-emerald-600: #0f8567;
-  --color-emerald-50: #effaf6;
-  --color-alabaster: #f7f9f8;
-  --color-popup: #d94e1f;
-  --color-popup-dark: #b63b12;
-  --color-popup-light: #ff9a62;
+  --color-navy-950: #0b192c;
+  --color-navy-900: #10243e;
+  --color-navy-800: #19365a;
+  --color-steel-700: #0e7490;
+  --color-steel-600: #0891b2;
+  --color-ice-50: #eef6fb;
+  --color-porcelain: #f5f7fa;
+  --color-accent: #f59e0b;
+  --color-accent-dark: #d97706;
+  --color-popup: #1d4ed8;
+  --color-popup-dark: #1e3a8a;
+  --color-popup-light: #7dd3fc;
 }
 
 @layer base {
@@ -24,8 +26,8 @@
   }
 
   body {
-    background-color: #f7f9f8;
-    color: #162624;
+    background-color: #f5f7fa;
+    color: #0f172a;
     font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
     padding-bottom: 4.5rem;
   }
@@ -37,33 +39,39 @@
   }
 }
 
-/* Active in-body internal & external links: underlined + vibrant popup color */
+/* Subtle architectural grid texture for dark navy banners */
+.bg-arch-grid {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Active in-body internal & external links: underlined + vivid royal cobalt popup color */
 .body-link {
-  color: #d94e1f;
+  color: #1d4ed8;
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: #d94e1f;
+  text-decoration-color: #2563eb;
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
   border-radius: 4px;
   padding: 0 2px;
-  transition: color 180ms ease, background-color 180ms ease, text-decoration-color 180ms ease, transform 180ms ease;
+  transition: color 180ms ease, background-color 180ms ease, text-decoration-color 180ms ease;
 }
 
 .body-link:hover,
 .body-link:focus-visible,
 .body-link:active {
-  color: #9e2d08;
-  background-color: rgba(217, 78, 31, 0.14);
-  text-decoration-color: #0d6e56;
+  color: #1e3a8a;
+  background-color: rgba(37, 99, 235, 0.12);
+  text-decoration-color: #0e7490;
   outline: none;
 }
 
 .body-link-on-dark {
-  color: #ff9a62;
+  color: #7dd3fc;
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: #ff9a62;
+  text-decoration-color: #7dd3fc;
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
   border-radius: 4px;
@@ -75,20 +83,20 @@
 .body-link-on-dark:focus-visible,
 .body-link-on-dark:active {
   color: #ffffff;
-  background-color: rgba(255, 154, 98, 0.24);
+  background-color: rgba(125, 211, 252, 0.22);
   text-decoration-color: #ffffff;
 }
 
 /* Subtle pulsing ring for phone-first conversion button */
 @keyframes pulseRing {
   0% {
-    box-shadow: 0 0 0 0 rgba(217, 78, 31, 0.55);
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.5);
   }
   70% {
-    box-shadow: 0 0 0 12px rgba(217, 78, 31, 0);
+    box-shadow: 0 0 0 12px rgba(245, 158, 11, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(217, 78, 31, 0);
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0);
   }
 }
 

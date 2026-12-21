@@ -96,7 +96,7 @@ export default async function LocationDetailPage({
       <JsonLd data={schema} />
 
       {/* HERO */}
-      <section className="bg-[#071917] text-white">
+      <section className="bg-[#0b192c] text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
           <div className="space-y-5 lg:col-span-7">
             <Breadcrumbs
@@ -107,8 +107,8 @@ export default async function LocationDetailPage({
               ]}
               onDark
             />
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-200">
-              <MapPin className="h-3.5 w-3.5 text-[#ff9a62]" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-400/30 bg-sky-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-200">
+              <MapPin className="h-3.5 w-3.5 text-[#f59e0b]" />
               {location.county} • ZIP {location.zipCodes.join(", ")}
             </span>
             <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">{location.h1}</h1>
@@ -146,7 +146,7 @@ export default async function LocationDetailPage({
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="space-y-10 lg:col-span-8">
             <Reveal className="space-y-4">
-              <h2 className="text-2xl font-extrabold text-[#0d2825] sm:text-3xl">
+              <h2 className="text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
                 {location.localClimateHeading}
               </h2>
               {location.localClimateParagraphs.map((p, idx) => (
@@ -157,7 +157,7 @@ export default async function LocationDetailPage({
             </Reveal>
 
             <Reveal className="space-y-4">
-              <h2 className="text-2xl font-extrabold text-[#0d2825] sm:text-3xl">
+              <h2 className="text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
                 {location.housingProfileHeading}
               </h2>
               {location.housingProfileParagraphs.map((p, idx) => (
@@ -172,7 +172,7 @@ export default async function LocationDetailPage({
 
             {/* COMMON LOCAL ISSUES */}
             <Reveal className="space-y-4">
-              <h2 className="text-2xl font-extrabold text-[#0d2825] sm:text-3xl">
+              <h2 className="text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
                 Frequent Mold &amp; Moisture Problems in {location.city}
               </h2>
               <StaggerGrid className="grid gap-4 sm:grid-cols-2">
@@ -181,7 +181,7 @@ export default async function LocationDetailPage({
                     key={issue.title}
                     className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
                   >
-                    <h3 className="text-base font-bold text-[#0d2825]">{issue.title}</h3>
+                    <h3 className="text-base font-bold text-[#0b192c]">{issue.title}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-slate-600">{issue.detail}</p>
                   </StaggerCard>
                 ))}
@@ -190,16 +190,16 @@ export default async function LocationDetailPage({
 
             {/* WHEN TO CALL */}
             <Reveal className="rounded-3xl border border-amber-200 bg-amber-50/70 p-7">
-              <div className="flex items-center gap-2.5 text-[#b63b12]">
+              <div className="flex items-center gap-2.5 text-[#b45309]">
                 <AlertTriangle className="h-5 w-5 shrink-0" />
-                <h2 className="text-2xl font-extrabold text-[#0d2825]">
+                <h2 className="text-2xl font-extrabold text-[#0b192c]">
                   {location.whenToCallHeading}
                 </h2>
               </div>
               <ul className="mt-4 space-y-3">
                 {location.whenToCallPoints.map((pt) => (
                   <li key={pt} className="flex items-start gap-3 text-sm text-slate-800 sm:text-base">
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#0d6e56]" />
+                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#0e7490]" />
                     <span>{pt}</span>
                   </li>
                 ))}
@@ -208,7 +208,7 @@ export default async function LocationDetailPage({
 
             {/* PROCESS IN CITY */}
             <Reveal className="space-y-4">
-              <h2 className="text-2xl font-extrabold text-[#0d2825] sm:text-3xl">
+              <h2 className="text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
                 How Local {location.city} Mold Matching Works
               </h2>
               <div className="grid gap-4 sm:grid-cols-2">
@@ -217,10 +217,10 @@ export default async function LocationDetailPage({
                     key={item.step}
                     className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
                   >
-                    <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#0d2825] text-xs font-extrabold text-[#ff9a62]">
+                    <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#0b192c] text-xs font-extrabold text-[#f59e0b]">
                       0{idx + 1}
                     </span>
-                    <h3 className="mt-3 text-base font-bold text-[#0d2825]">{item.step}</h3>
+                    <h3 className="mt-3 text-base font-bold text-[#0b192c]">{item.step}</h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{item.detail}</p>
                   </div>
                 ))}
@@ -228,8 +228,8 @@ export default async function LocationDetailPage({
             </Reveal>
 
             {/* CONTEXTUAL INTERNAL + EXTERNAL LINKS */}
-            <Reveal className="rounded-3xl border border-emerald-900/15 bg-[#effaf6] p-7">
-              <h2 className="text-xl font-extrabold text-[#0d2825]">
+            <Reveal className="rounded-3xl border border-sky-900/15 bg-[#eef6fb] p-7">
+              <h2 className="text-xl font-extrabold text-[#0b192c]">
                 Related Services &amp; Neighboring River Region Cities
               </h2>
               <p className="mt-2 text-sm text-slate-700">
@@ -238,14 +238,14 @@ export default async function LocationDetailPage({
               <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
                 {location.internalLinks.map((link) => (
                   <li key={link.href} className="flex items-center gap-2 text-sm">
-                    <ArrowRight className="h-3.5 w-3.5 shrink-0 text-[#d94e1f]" />
+                    <ArrowRight className="h-3.5 w-3.5 shrink-0 text-[#1d4ed8]" />
                     <Link href={link.href} className="body-link">
                       {link.anchor}
                     </Link>
                   </li>
                 ))}
               </ul>
-              <div className="mt-6 border-t border-emerald-900/15 pt-4 text-sm text-slate-700">
+              <div className="mt-6 border-t border-sky-900/15 pt-4 text-sm text-slate-700">
                 {location.externalLink.context}{" "}
                 <a
                   href={location.externalLink.url}
@@ -262,7 +262,7 @@ export default async function LocationDetailPage({
 
             {/* CITY FAQS */}
             <Reveal className="space-y-4">
-              <h2 className="text-2xl font-extrabold text-[#0d2825] sm:text-3xl">
+              <h2 className="text-2xl font-extrabold text-[#0b192c] sm:text-3xl">
                 {location.cityState} Mold Removal FAQs
               </h2>
               <FaqAccordion items={location.localFaqs} />
@@ -272,8 +272,8 @@ export default async function LocationDetailPage({
           {/* SIDEBAR */}
           <aside className="space-y-6 lg:col-span-4">
             <div className="sticky top-24 space-y-6">
-              <div className="rounded-3xl bg-[#0d2825] p-7 text-white shadow-xl">
-                <span className="text-xs font-bold uppercase tracking-wider text-emerald-300">
+              <div className="rounded-3xl bg-[#0b192c] p-7 text-white shadow-xl">
+                <span className="text-xs font-bold uppercase tracking-wider text-sky-300">
                   {location.county} Dispatch
                 </span>
                 <h3 className="mt-2 text-2xl font-extrabold">
@@ -299,7 +299,7 @@ export default async function LocationDetailPage({
               </div>
 
               <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
-                <h3 className="text-base font-extrabold text-[#0d2825]">
+                <h3 className="text-base font-extrabold text-[#0b192c]">
                   {location.city} Neighborhoods Served
                 </h3>
                 <div className="mt-3 flex flex-wrap gap-2">

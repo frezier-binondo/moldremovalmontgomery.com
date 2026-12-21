@@ -79,7 +79,7 @@ export default function HomePage() {
       <JsonLd data={structuredData} />
 
       {/* HERO SECTION WITH VISIBLE FULL-BLEED BACKGROUND IMAGE */}
-      <section className="relative overflow-hidden bg-[#071917] text-white">
+      <section className="relative overflow-hidden bg-[#0b192c] text-white">
         <Image
           src={HOME_CONTENT.hero.backgroundImage}
           alt={HOME_CONTENT.hero.backgroundImageAlt}
@@ -89,18 +89,18 @@ export default function HomePage() {
           className="object-cover object-center opacity-60"
         />
         <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#071917]/88 via-[#071917]/60 to-[#071917]/35"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0b192c]/88 via-[#0b192c]/60 to-[#0b192c]/35"
           aria-hidden="true"
         />
         <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#071917]/80 via-transparent to-[#071917]/35"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b192c]/80 via-transparent to-[#0b192c]/35"
           aria-hidden="true"
         />
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:py-24 lg:px-8">
           <div className="space-y-6 lg:col-span-7">
             <Reveal>
-              <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-emerald-200">
-                <MapPin className="h-3.5 w-3.5 text-[#ff9a62]" />
+              <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.14em] text-sky-200">
+                <MapPin className="h-3.5 w-3.5 text-[#f59e0b]" />
                 {HOME_CONTENT.hero.badge}
               </span>
             </Reveal>
@@ -131,10 +131,10 @@ export default function HomePage() {
             </Reveal>
 
             <Reveal delay={0.26}>
-              <ul className="grid gap-2.5 pt-4 text-sm text-emerald-100/90 sm:grid-cols-3">
+              <ul className="grid gap-2.5 pt-4 text-sm text-slate-100/95 sm:grid-cols-3">
                 {HOME_CONTENT.hero.highlights.map((item) => (
                   <li key={item} className="flex items-start gap-2">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#ff9a62]" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#f59e0b]" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -143,7 +143,7 @@ export default function HomePage() {
           </div>
 
           <Reveal delay={0.16} className="lg:col-span-5">
-            <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-[#0d2825] shadow-2xl">
+            <div className="relative overflow-hidden rounded-3xl border border-sky-200/20 bg-[#10243e] shadow-2xl ring-1 ring-white/10">
               <div className="relative aspect-[4/3] w-full">
                 <Image
                   src={HOME_CONTENT.hero.image}
@@ -153,15 +153,15 @@ export default function HomePage() {
                   sizes="(max-width: 1024px) 100vw, 45vw"
                   className="object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#071917]/80 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0b192c]/80 via-transparent to-transparent" />
               </div>
-              <div className="grid grid-cols-3 divide-x divide-white/10 border-t border-white/10 bg-[#0b2320] px-4 py-4 text-center">
+              <div className="grid grid-cols-3 divide-x divide-white/10 border-t border-sky-300/15 bg-[#0b192c]/95 px-4 py-4 text-center">
                 <div>
-                  <p className="text-lg font-extrabold text-[#ff9a62]">24–48h</p>
+                  <p className="text-lg font-extrabold text-[#f59e0b]">24–48h</p>
                   <p className="text-[11px] font-medium text-slate-300">Growth Window</p>
                 </div>
                 <div>
-                  <p className="text-lg font-extrabold text-emerald-300">9 Core</p>
+                  <p className="text-lg font-extrabold text-sky-300">9 Core</p>
                   <p className="text-[11px] font-medium text-slate-300">Mold Services</p>
                 </div>
                 <div>
@@ -195,11 +195,11 @@ export default function HomePage() {
           </Reveal>
 
           <Reveal delay={0.1} className="space-y-5 lg:col-span-6">
-            <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
               <Droplets className="h-4 w-4" />
               {HOME_CONTENT.problemOverview.eyebrow}
             </span>
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825] sm:text-4xl">
+            <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c] sm:text-4xl">
               {HOME_CONTENT.problemOverview.heading}
             </h2>
             <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -223,11 +223,11 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-12">
             <Reveal className="space-y-5 lg:col-span-5">
-              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#d94e1f]">
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#1d4ed8]">
                 <AlertCircle className="h-4 w-4" />
                 {HOME_CONTENT.whenToCallPro.eyebrow}
               </span>
-              <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825] sm:text-4xl">
+              <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c] sm:text-4xl">
                 {HOME_CONTENT.whenToCallPro.heading}
               </h2>
               <RichText
@@ -253,14 +253,14 @@ export default function HomePage() {
               {HOME_CONTENT.whenToCallPro.criteria.map((item) => (
                 <StaggerCard
                   key={item.title}
-                  className="rounded-2xl border border-slate-200 bg-[#f7f9f8] p-6 shadow-sm"
+                  className="rounded-2xl border border-slate-200 bg-[#f5f7fa] p-6 shadow-sm"
                 >
                   <div className="flex items-start gap-3.5">
-                    <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#0d2825] text-[#ff9a62]">
+                    <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#0b192c] text-[#f59e0b]">
                       <ShieldCheck className="h-4 w-4" />
                     </span>
                     <div className="space-y-1.5">
-                      <h3 className="text-lg font-bold text-[#0d2825]">{item.title}</h3>
+                      <h3 className="text-lg font-bold text-[#0b192c]">{item.title}</h3>
                       <RichText
                         text={item.body}
                         links={item.links}
@@ -279,10 +279,10 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <Reveal className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div className="max-w-2xl space-y-2">
-            <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+            <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
               Complete Montgomery Service Silo
             </span>
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825] sm:text-4xl">
+            <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c] sm:text-4xl">
               Nine Specialized Mold Services Under One Roof
             </h2>
             <p className="text-base text-slate-600">
@@ -311,12 +311,12 @@ export default function HomePage() {
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <span className="absolute left-3.5 top-3.5 rounded-full bg-[#071917]/85 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-emerald-200 backdrop-blur-sm">
+                <span className="absolute left-3.5 top-3.5 rounded-full bg-[#0b192c]/85 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-sky-200 backdrop-blur-sm">
                   {service.category}
                 </span>
               </div>
               <div className="flex flex-1 flex-col p-6">
-                <h3 className="text-xl font-bold text-[#0d2825]">{service.shortName}</h3>
+                <h3 className="text-xl font-bold text-[#0b192c]">{service.shortName}</h3>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">
                   {service.tagline}
                 </p>
@@ -324,7 +324,7 @@ export default function HomePage() {
                   <Link href={`/services/${service.slug}`} className="body-link text-sm">
                     Explore {service.shortName}
                   </Link>
-                  <ArrowRight className="h-4 w-4 text-[#d94e1f] transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="h-4 w-4 text-[#1d4ed8] transition-transform group-hover:translate-x-1" />
                 </div>
               </div>
             </StaggerCard>
@@ -337,11 +337,11 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-start gap-12 lg:grid-cols-12">
             <Reveal className="space-y-5 lg:col-span-7">
-              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
                 <Building2 className="h-4 w-4" />
                 {HOME_CONTENT.localHousingRealities.eyebrow}
               </span>
-              <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825] sm:text-4xl">
+              <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c] sm:text-4xl">
                 {HOME_CONTENT.localHousingRealities.heading}
               </h2>
               <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -368,8 +368,8 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="rounded-2xl border border-emerald-900/10 bg-[#effaf6] p-6">
-                <h3 className="text-lg font-extrabold text-[#0d2825]">
+              <div className="rounded-2xl border border-sky-900/10 bg-[#eef6fb] p-6">
+                <h3 className="text-lg font-extrabold text-[#0b192c]">
                   Nearby River Region Service Areas
                 </h3>
                 <p className="mt-1.5 text-sm text-slate-700">
@@ -379,14 +379,14 @@ export default function HomePage() {
                 <ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
                   {ALL_LOCATIONS.map((loc) => (
                     <li key={loc.slug} className="flex items-center gap-2 text-sm">
-                      <MapPin className="h-4 w-4 shrink-0 text-[#0d6e56]" />
+                      <MapPin className="h-4 w-4 shrink-0 text-[#0e7490]" />
                       <Link href={`/locations/${loc.slug}`} className="body-link">
                         {loc.cityState}
                       </Link>
                     </li>
                   ))}
                 </ul>
-                <div className="mt-4 pt-3 border-t border-emerald-900/10">
+                <div className="mt-4 pt-3 border-t border-sky-900/10">
                   <Link href="/locations" className="body-link text-sm">
                     View full Tri-County River Region locations hub
                   </Link>
@@ -400,10 +400,10 @@ export default function HomePage() {
       {/* SECTION 5: 6-STEP PROCESS */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl space-y-3">
-          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
             {HOME_CONTENT.processSteps.eyebrow}
           </span>
-          <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825] sm:text-4xl">
+          <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c] sm:text-4xl">
             {HOME_CONTENT.processSteps.heading}
           </h2>
           <RichText
@@ -419,10 +419,10 @@ export default function HomePage() {
               key={step.number}
               className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
             >
-              <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#0d2825] text-sm font-extrabold text-[#ff9a62]">
+              <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#0b192c] text-sm font-extrabold text-[#f59e0b]">
                 {step.number}
               </span>
-              <h3 className="mt-4 text-lg font-bold text-[#0d2825]">{step.title}</h3>
+              <h3 className="mt-4 text-lg font-bold text-[#0b192c]">{step.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">{step.description}</p>
             </StaggerCard>
           ))}
@@ -434,11 +434,11 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl space-y-16 px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <Reveal className="space-y-4 lg:col-span-7">
-              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
                 <Microscope className="h-4 w-4" />
                 {HOME_CONTENT.healthAndTestingSection.eyebrow}
               </span>
-              <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+              <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
                 {HOME_CONTENT.healthAndTestingSection.heading}
               </h2>
               <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -479,10 +479,10 @@ export default function HomePage() {
             </Reveal>
 
             <Reveal delay={0.1} className="order-1 space-y-4 lg:order-2 lg:col-span-7">
-              <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+              <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
                 {HOME_CONTENT.costFactorsSection.eyebrow}
               </span>
-              <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+              <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
                 {HOME_CONTENT.costFactorsSection.heading}
               </h2>
               <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -514,10 +514,10 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <Reveal className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div className="space-y-2">
-            <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+            <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
               Local Field Guides
             </span>
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+            <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
               Latest Montgomery Mold &amp; Moisture Articles
             </h2>
           </div>
@@ -542,10 +542,10 @@ export default function HomePage() {
                 />
               </div>
               <div className="flex flex-1 flex-col p-5">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-[#0d6e56]">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-[#0e7490]">
                   {post.category} • {post.readTime}
                 </span>
-                <h3 className="mt-2 text-base font-bold leading-snug text-[#0d2825]">
+                <h3 className="mt-2 text-base font-bold leading-snug text-[#0b192c]">
                   {post.title}
                 </h3>
                 <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600">{post.excerpt}</p>
@@ -563,10 +563,10 @@ export default function HomePage() {
       {/* SECTION 9: HOME FAQ PREVIEW */}
       <section className="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
         <Reveal className="mb-8 text-center">
-          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
             Quick Answers
           </span>
-          <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0d2825]">
+          <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0b192c]">
             Common Montgomery Mold Removal Questions
           </h2>
           <p className="mt-2 text-sm text-slate-600">

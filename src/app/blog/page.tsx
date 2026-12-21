@@ -37,12 +37,12 @@ export default function BlogHubPage() {
       <JsonLd data={schema} />
 
       {/* HERO */}
-      <section className="bg-[#071917] text-white">
+      <section className="bg-arch-grid bg-[#0b192c] text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
           <div className="space-y-5 lg:col-span-7">
             <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Blog" }]} onDark />
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-200">
-              <BookOpen className="h-3.5 w-3.5 text-[#ff9a62]" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-400/30 bg-sky-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-sky-200">
+              <BookOpen className="h-3.5 w-3.5 text-[#f59e0b]" />
               Central Alabama Building-Science Guides
             </span>
             <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">
@@ -74,10 +74,10 @@ export default function BlogHubPage() {
       {/* FEATURED BLOG ARTICLES GRID */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <Reveal className="mb-10 max-w-2xl space-y-2">
-          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d6e56]">
+          <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#0e7490]">
             In-Depth Local Articles
           </span>
-          <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+          <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
             Featured Montgomery Mold &amp; Humidity Field Guides
           </h2>
         </Reveal>
@@ -96,7 +96,7 @@ export default function BlogHubPage() {
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <span className="absolute left-4 top-4 rounded-full bg-[#071917]/85 px-3 py-1 text-xs font-bold text-emerald-200 backdrop-blur-sm">
+                <span className="absolute left-4 top-4 rounded-full bg-[#0b192c]/85 px-3 py-1 text-xs font-bold text-sky-200 backdrop-blur-sm">
                   {post.category}
                 </span>
               </div>
@@ -111,7 +111,7 @@ export default function BlogHubPage() {
                     {post.readTime}
                   </span>
                 </div>
-                <h3 className="mt-3 text-xl font-extrabold leading-snug text-[#0d2825]">
+                <h3 className="mt-3 text-xl font-extrabold leading-snug text-[#0b192c]">
                   {post.title}
                 </h3>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-600">{post.excerpt}</p>
@@ -119,7 +119,7 @@ export default function BlogHubPage() {
                   <Link href={`/blog/${post.slug}`} className="body-link text-sm">
                     Read Complete Guide
                   </Link>
-                  <ArrowRight className="h-4 w-4 text-[#d94e1f] transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="h-4 w-4 text-[#1d4ed8] transition-transform group-hover:translate-x-1" />
                 </div>
               </div>
             </StaggerCard>
@@ -131,7 +131,7 @@ export default function BlogHubPage() {
       <section className="border-y border-slate-200/80 bg-white py-16">
         <div className="mx-auto max-w-5xl space-y-12 px-4 sm:px-6 lg:px-8">
           <Reveal className="space-y-4">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+            <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
               {BLOG_HUB_CONTENT.editorialHeading}
             </h2>
             <div className="space-y-4 text-base leading-relaxed text-slate-700">
@@ -142,7 +142,7 @@ export default function BlogHubPage() {
           </Reveal>
 
           <Reveal className="space-y-5">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[#0d2825]">
+            <h2 className="text-3xl font-extrabold tracking-tight text-[#0b192c]">
               {BLOG_HUB_CONTENT.seasonalHeading}
             </h2>
             <RichText
@@ -154,10 +154,10 @@ export default function BlogHubPage() {
               {BLOG_HUB_CONTENT.seasons.map((item) => (
                 <div
                   key={item.season}
-                  className="rounded-2xl border border-slate-200 bg-[#f7f9f8] p-6"
+                  className="rounded-2xl border border-slate-200 bg-[#f5f7fa] p-6"
                 >
-                  <h3 className="text-lg font-extrabold text-[#0d2825]">{item.season}</h3>
-                  <p className="mt-1 text-xs font-bold uppercase tracking-wider text-[#d94e1f]">
+                  <h3 className="text-lg font-extrabold text-[#0b192c]">{item.season}</h3>
+                  <p className="mt-1 text-xs font-bold uppercase tracking-wider text-[#1d4ed8]">
                     {item.risk}
                   </p>
                   <p className="mt-3 text-sm leading-relaxed text-slate-700">{item.checklist}</p>

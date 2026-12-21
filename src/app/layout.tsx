@@ -46,7 +46,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${jakarta.variable} ${sourceSerif.variable}`}>
-      <body className="min-h-screen flex flex-col bg-[#f7f9f8] text-[#162624]">
+      <body className="min-h-screen flex flex-col bg-[#f5f7fa] text-[#0f172a]">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
