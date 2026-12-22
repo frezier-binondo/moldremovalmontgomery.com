@@ -37,6 +37,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "LfkWolslAfT5NdOQbusdna4hJwfvomivi4k-XPjAVJc",
+  },
 };
 
 export default function RootLayout({
